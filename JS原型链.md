@@ -1,4 +1,5 @@
 https://github.com/mqyqingfeng/Blog/issues/2
+
 prototype**指向**一个原型对象，该对象是调用该构造函数创建的**实例**的原型。每个实例都会从原型“继承”属性。
 
 prototype不是原型，而是它指向原型。
