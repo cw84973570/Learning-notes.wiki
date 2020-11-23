@@ -16,3 +16,9 @@ __proto__并不真正的存在于prototype中，绝大部分浏览器都支持�
 
 继承意味着复制操作，然而JS并不会复制对象的属性，而是只是在两个对象之间建立连接，委托的说法更准确些。
 
+https://blog.crimx.com/2014/07/27/javascript-inheritance/
+
+原型链适合用来继承方法，不适合用来继承属性，因为方法一般是公共的，而属性往往是个个实例间独立的。
+
+function Person () {} Person.__proto__ === Function.prototype // true 说明Person是一个Function的实例。
+
