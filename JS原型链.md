@@ -1,6 +1,6 @@
 https://github.com/mqyqingfeng/Blog/issues/2
 
-prototype**指向**一个原型对象，该对象是调用该构造函数创建的**实例**的原型。每个实例都会从原型“继承”属性。
+prototype**指向**一个对象，该对象是调用该构造函数创建的**实例**的原型。每个实例都会从原型“继承”属性。
 
 prototype不是原型，而是它指向原型。
 
@@ -10,7 +10,9 @@ prototype不是原型，而是它指向原型。
 
 实例有个__proto__属性，指向原型，原型也有自己的__proto__属性，指向原型的原型，换句话说就是原型也是自己的原型的一个实例。
 
-一直到Object的原型，即Object.prototype.Object原型的原型为null，即Object.prototype.__proto__为null
+一直到Object的原型，即Object.prototype，Object原型的原型为null，即Object.prototype.__proto__为null。
+
+这些相互关联的实例和原型构成的链状结构就是原型链。
 
 __proto__并不真正的存在于prototype中，绝大部分浏览器都支持这个非标准的方法访问原型，相当于一个getter/setter
 
