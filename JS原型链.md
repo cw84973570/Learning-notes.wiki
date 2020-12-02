@@ -22,5 +22,5 @@ https://blog.crimx.com/2014/07/27/javascript-inheritance/
 
 原型链适合用来继承方法，不适合用来继承属性，因为方法一般是公共的，而属性往往是个个实例间独立的。
 
-function Person () {} Person.__proto__ === Function.prototype // true 说明Person是一个Function的实例。
+function Person () {} Person.\_\_proto\_\_ === Function.prototype // true 说明Person是一个Function的实例。
 
