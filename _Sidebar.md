@@ -15,3 +15,5 @@
 [9 参数按值传递](https://github.com/cw84973570/Learning-notes/wiki/9.-%E5%8F%82%E6%95%B0%E6%8C%89%E5%80%BC%E4%BC%A0%E9%80%92)
 
 [10 call和apply的模拟实现](https://github.com/cw84973570/Learning-notes/wiki/10.-call%E5%92%8Capply%E7%9A%84%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0)
+
+[11 bind的实现](https://github.com/cw84973570/Learning-notes/wiki/11.-bind%E7%9A%84%E5%AE%9E%E7%8E%B0)
