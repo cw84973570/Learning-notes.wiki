@@ -2,11 +2,12 @@
 
 [2 JS词法作用域和动态作用域](https://github.com/cw84973570/Learning-notes/wiki/2.-JS%E8%AF%8D%E6%B3%95%E4%BD%9C%E7%94%A8%E5%9F%9F%E5%92%8C%E5%8A%A8%E6%80%81%E4%BD%9C%E7%94%A8%E5%9F%9F)
 
-[3 作用域链](https://github.com/cw84973570/Learning-notes/wiki/3.-%E4%BD%9C%E7%94%A8%E5%9F%9F%E9%93%BE)
+[3 执行上下文栈](https://github.com/cw84973570/Learning-notes/wiki/5.-%E6%89%A7%E8%A1%8C%E4%B8%8A%E4%B8%8B%E6%96%87%E6%A0%88)
+
 
 [4 变量对象](https://github.com/cw84973570/Learning-notes/wiki/4.-%E5%8F%98%E9%87%8F%E5%AF%B9%E8%B1%A1)
 
-[5 执行上下文栈](https://github.com/cw84973570/Learning-notes/wiki/5.-%E6%89%A7%E8%A1%8C%E4%B8%8A%E4%B8%8B%E6%96%87%E6%A0%88)
+[5 作用域链](https://github.com/cw84973570/Learning-notes/wiki/3.-%E4%BD%9C%E7%94%A8%E5%9F%9F%E9%93%BE)
 
 [6 this](https://github.com/cw84973570/Learning-notes/wiki/6.-this)
 
