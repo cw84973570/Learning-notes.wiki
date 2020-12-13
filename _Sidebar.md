@@ -18,3 +18,9 @@
 [10 call和apply的模拟实现](https://github.com/cw84973570/Learning-notes/wiki/10.-call%E5%92%8Capply%E7%9A%84%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0)
 
 [11 bind的实现](https://github.com/cw84973570/Learning-notes/wiki/11.-bind%E7%9A%84%E5%AE%9E%E7%8E%B0)
+
+[12 new的模拟实现](https://github.com/cw84973570/Learning-notes/wiki/12.-new%E7%9A%84%E6%A8%A1%E6%8B%9F%E5%AE%9E%E7%8E%B0)
+
+[13 数组对象与arguments](https://github.com/cw84973570/Learning-notes/wiki/13%E6%95%B0%E7%BB%84%E5%AF%B9%E8%B1%A1%E4%B8%8Earguments)
+
+[14 创建对象的多种方法及优缺点](https://github.com/cw84973570/Learning-notes/wiki/14.-%E5%88%9B%E5%BB%BA%E5%AF%B9%E8%B1%A1%E7%9A%84%E5%A4%9A%E7%A7%8D%E6%96%B9%E6%B3%95%E5%8F%8A%E4%BC%98%E7%BC%BA%E7%82%B9)
