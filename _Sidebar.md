@@ -24,3 +24,5 @@
 [13 数组对象与arguments](https://github.com/cw84973570/Learning-notes/wiki/13%E6%95%B0%E7%BB%84%E5%AF%B9%E8%B1%A1%E4%B8%8Earguments)
 
 [14 创建对象的多种方法及优缺点](https://github.com/cw84973570/Learning-notes/wiki/14.-%E5%88%9B%E5%BB%BA%E5%AF%B9%E8%B1%A1%E7%9A%84%E5%A4%9A%E7%A7%8D%E6%96%B9%E6%B3%95%E5%8F%8A%E4%BC%98%E7%BC%BA%E7%82%B9)
+
+[15 继承的多种方式和优缺点](https://github.com/cw84973570/Learning-notes/wiki/15-%E5%B7%B1%E6%88%90%E7%9A%84%E5%A4%9A%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%92%8C%E4%BC%98%E7%BC%BA%E7%82%B9)
