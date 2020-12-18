@@ -11,6 +11,8 @@
 
 [6 this](https://github.com/cw84973570/Learning-notes/wiki/6.-this)
 
+[7 执行上下文](https://github.com/cw84973570/Learning-notes/wiki/7-%E6%89%A7%E8%A1%8C%E4%B8%8A%E4%B8%8B%E6%96%87)
+
 [8 闭包](https://github.com/cw84973570/Learning-notes/wiki/8.-%E9%97%AD%E5%8C%85)
 
 [9 参数按值传递](https://github.com/cw84973570/Learning-notes/wiki/9.-%E5%8F%82%E6%95%B0%E6%8C%89%E5%80%BC%E4%BC%A0%E9%80%92)
