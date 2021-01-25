@@ -32,4 +32,4 @@
 
 * 你不知道的JS笔记
 
-  * [强制转换]
+  * [强制转换](https://github.com/cw84973570/Learning-notes/wiki/%E5%BC%BA%E5%88%B6%E8%BD%AC%E6%8D%A2)
