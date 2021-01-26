@@ -29,7 +29,8 @@ Object.defineProperty(obj, 'foo', {
       writable: true,
       enumberable: false // 报错 Cannot redefine property: foo
     })
-  * 对于普通属性来说该描述符为true
+  * 对于普通属性来说该描述符为true。
+  * 如果该描述符为false且writable为true，则可以修改writable和value的值。
 
 *enumberable
 
