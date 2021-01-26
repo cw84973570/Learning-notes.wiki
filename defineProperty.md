@@ -57,7 +57,11 @@ Object.defineProperty(obj, 'foo', {
 
 *set
 
-  *只有一个argument
+  *只有一个argument，值为设置的值
+  *this同get
 
+
+如果一个访问器没有`vaule`、`writable`、`get`和`set`中的任意一个键，则它被认为是数据描述器。
+如果同时有数据描述器和访问描述器，则会报错。
 
 
