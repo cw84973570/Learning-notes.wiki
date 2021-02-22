@@ -22,18 +22,18 @@ Object.defineProperty(obj, 'foo', {
       Object.defineProperty(obj, 'foo', {
         value: 'bar',
         writable: true,
-        enumberable: true
+        enumerable: true
       })
       Object.defineProperty(obj, 'foo', {
         value: 'bar',
         writable: true,
-        enumberable: false // 报错 Cannot redefine property: foo
+        enumerable: false // 报错 Cannot redefine property: foo
       })
       ```
   * 对于普通属性来说该描述符为true。
   * 如果该描述符为false且writable为true，则可以修改writable和value的值。
 
-* enumberable
+* enumerable
 
   * 属性是否可枚举，也就是是否可以被`for...in`循环或`Object.keys`方法遍历。
   * 如果不在描述器里传递该参数，默认为false。
